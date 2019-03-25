@@ -74,12 +74,12 @@ Example SET PROCESSAPPLICATION_FILTER =-processApplicationFilter "Webgoat"
 
 <a name="expect"></a>
 # What results can you expect?
-On Excel file per application, containing 6 Tabs (1 summary Tab with subtotals, and 5 detail Tabs Functional, Technical, Added, Modified, Deleted)
-For all the snapshots selected with the VERSION_FILTER parameter (All, Last Two, or Last One)
-Only for the applications listed in the parameter PROCESSAPPLICATION_FILTER value, if defined. For all applications otherwise.
-Only for the central schemas listed in the parameter CENTRALSCHEMAS value.
+1 Excel file generated per application, containing 6 Tabs (1 summary Tab with subtotals, and 5 detail Tabs Functional, Technical, Added, Modified, Deleted)    
+For all the snapshots selected with the VERSION_FILTER parameter (All, Last Two, or Last One)    
+Only for the applications listed in the parameter PROCESSAPPLICATION_FILTER value, if defined. For all applications otherwise.    
+Only for the central schemas listed in the parameter CENTRALSCHEMAS value.    
 
-0 Function points values lines are filtered from the detail Tabs.
+0 Function point lines are filtered from the detail Tabs.    
 
 <a name="links"></a>
 ## Links
