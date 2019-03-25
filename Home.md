@@ -33,7 +33,7 @@ When you want to generate an Excel report that is providing the details of funct
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.2 and 8.3.  
+This extension is compatible with all AIP versions 8.2.x and 8.3.x  
 It has been tested with 8.2.5 and 8.3.6
 
 <a name="supporteddbms"></a>
