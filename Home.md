@@ -98,5 +98,5 @@ N/A
 
 <a name="rn"></a>
 # Release Notes
-## Version 1.0.6
+## Version 1.0.7
 * Initial version published
